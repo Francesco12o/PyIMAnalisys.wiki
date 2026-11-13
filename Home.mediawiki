@@ -1,0 +1,1974 @@
+
+{{DISPLAYTITLE:PyIMAnalisys — Home}}
+
+<div style="text-align:center; padding:30px 15px; border-radius:12px; background:linear-gradient(120deg,#111827,#263b59); color:white;">
+
+<div style="font-size:38px; font-weight:bold; letter-spacing:2px;">
+PyIMAnalisys
+</div>
+
+<div style="font-size:18px; margin-top:12px;">
+Local AI-powered Image and Video Analysis
+</div>
+
+<div style="font-size:13px; margin-top:18px;">
+PYTHON • FLASK • OPENCV • OLLAMA • COMPUTER VISION
+</div>
+
+</div>
+
+__NOTOC__
+
+= Welcome to PyIMAnalisys =
+
+Welcome to the official documentation homepage for '''PyIMAnalisys'''.
+
+PyIMAnalisys is a Python-based image and video analysis project designed around local processing, computer vision, and artificial intelligence.
+
+The project brings together several Python modules, machine-learning models, image-processing capabilities, and an interface for working with visual information.
+
+This wiki documents the project architecture, components, development practices, installation concepts, supported workflows, configuration, troubleshooting, and future development.
+
+== About this wiki ==
+
+This wiki is intended to be the central documentation resource for PyIMAnalisys.
+
+It provides information for:
+
+* Developers.
+* Contributors.
+* System administrators.
+* Python programmers.
+* Computer vision enthusiasts.
+* Users exploring local AI.
+* People interested in image analysis.
+* People interested in video processing.
+* Maintainers of the project.
+
+The documentation is organized around the actual project structure and its known components.
+
+== Project overview ==
+
+PyIMAnalisys combines traditional computer vision techniques with AI-assisted visual understanding.
+
+The project is developed using Python and integrates several components that work together to process visual data.
+
+The project directory includes:
+
+* Python application modules.
+* Image analysis components.
+* Video processing components.
+* Vision-related functionality.
+* Encoding-related functionality.
+* Search-related functionality.
+* HTML templates.
+* Model storage.
+* Upload storage.
+* Description storage.
+* Project documentation.
+
+== Project information ==
+
+{| class="wikitable" style="width:100%;"
+! Property
+! Information
+|-
+| Project name
+| PyIMAnalisys
+|-
+| Primary language
+| Python
+|-
+| Application framework
+| Flask
+|-
+| Computer vision
+| OpenCV
+|-
+| Local AI integration
+| Ollama
+|-
+| Default vision model
+| moondream
+|-
+| Project type
+| Image and video analysis
+|-
+| Processing approach
+| Local-first
+|-
+| Repository
+| [https://github.com/Francesco12o/PyIMAnalisys GitHub repository]
+|}
+
+== Main objectives ==
+
+The main objectives of PyIMAnalisys are:
+
+* Provide image analysis functionality.
+* Support video-related processing.
+* Integrate computer vision tools.
+* Use locally available AI models.
+* Organize uploaded visual data.
+* Generate and store descriptions.
+* Provide a modular Python architecture.
+* Make visual analysis accessible through a web application.
+* Keep the project extensible.
+* Allow future integration of additional models.
+* Support independent development of individual components.
+
+= Navigation =
+
+== Main documentation ==
+
+* [[Home|Home]]
+* [[About PyIMAnalisys]]
+* [[Features]]
+* [[Architecture]]
+* [[Installation]]
+* [[Configuration]]
+* [[Getting Started]]
+* [[Usage]]
+* [[Development]]
+* [[Troubleshooting]]
+* [[FAQ]]
+* [[Roadmap]]
+* [[Contributing]]
+* [[License]]
+
+== Technical documentation ==
+
+* [[Python Modules]]
+* [[Image Analysis]]
+* [[Image Description]]
+* [[Video Processing]]
+* [[Vision System]]
+* [[Encoding System]]
+* [[Search System]]
+* [[Flask Application]]
+* [[HTML Templates]]
+* [[AI Models]]
+* [[Ollama Integration]]
+* [[OpenCV Integration]]
+* [[Storage System]]
+* [[Uploads]]
+* [[Descriptions]]
+
+= Features =
+
+== Image analysis ==
+
+Image analysis is one of the primary areas of PyIMAnalisys.
+
+The project contains dedicated Python modules for image-related functionality.
+
+Image analysis can involve:
+
+* Loading image files.
+* Reading image metadata.
+* Processing image data.
+* Detecting visual elements.
+* Extracting information from images.
+* Applying computer vision operations.
+* Preparing images for AI processing.
+* Working with model outputs.
+* Producing descriptions.
+* Organizing analysis results.
+
+The actual functionality depends on the implementation of the corresponding Python modules and installed models.
+
+== Image description ==
+
+Image description functionality is represented by the image-description component.
+
+Its purpose is to work with visual information and produce textual descriptions.
+
+Possible description workflows include:
+
+* Selecting an image.
+* Loading the image.
+* Preparing the image for processing.
+* Sending visual input to a compatible model.
+* Receiving model-generated information.
+* Processing the returned text.
+* Saving the description.
+* Retrieving previously generated descriptions.
+
+== Video processing ==
+
+PyIMAnalisys also includes a dedicated video-related component.
+
+Video processing is an important extension of image analysis because a video can be treated as a sequence of visual frames.
+
+A typical video-processing workflow may involve:
+
+* Selecting a video.
+* Opening the video stream.
+* Reading frames.
+* Processing individual frames.
+* Extracting visual information.
+* Performing analysis on selected frames.
+* Producing results.
+* Storing relevant output.
+
+The exact implementation is defined by the project's video module.
+
+== Computer vision ==
+
+Computer vision allows software to interpret and process visual information.
+
+PyIMAnalisys includes OpenCV in its technology stack.
+
+Computer vision operations can include:
+
+* Image loading.
+* Image conversion.
+* Image resizing.
+* Color-space conversion.
+* Frame extraction.
+* Object detection.
+* Image preprocessing.
+* Visual feature processing.
+* Image transformations.
+
+== Local artificial intelligence ==
+
+PyIMAnalisys integrates with Ollama for local AI model execution.
+
+Local model execution allows compatible AI workloads to run through a locally available model service.
+
+The project uses a vision-language model configuration with moondream as its default model.
+
+Local AI integration provides a foundation for:
+
+* Image understanding.
+* Visual question answering.
+* Image descriptions.
+* AI-assisted analysis.
+* Text generation from visual input.
+
+The actual capabilities depend on the selected model and its supported input formats.
+
+= Architecture =
+
+== General architecture ==
+
+PyIMAnalisys is organized as a collection of Python modules and supporting directories.
+
+The application can be understood through several logical layers.
+
+{| class="wikitable" style="width:100%;"
+! Layer
+! Responsibility
+|-
+| Application layer
+| Main application and request handling.
+|-
+| Web interface
+| HTML templates and user-facing pages.
+|-
+| Image processing
+| Image-related operations.
+|-
+| Video processing
+| Video-related operations.
+|-
+| Vision integration
+| AI and visual understanding.
+|-
+| Encoding
+| Encoding-related operations.
+|-
+| Search
+| Search-related functionality.
+|-
+| Storage
+| Uploaded files and descriptions.
+|-
+| Models
+| Local model assets.
+|}
+
+== Project directory structure ==
+
+The following represents the known project layout.
+
+<pre>
+PyPortable-Workspace/
+|
++-- LICENSE.md
++-- README.md
+|
++-- imganalisys.py
++-- imgdescript.py
++-- upload.py
++-- video.py
++-- vision.py
++-- vsiencode.py
++-- vsfind.py
+|
++-- templates/
+|
++-- models/
+|
++-- uploads/
+|   +-- .dummy
+|
++-- descriptions/
+    +-- .dummy
+</pre>
+
+== Main application ==
+
+The main application entry point is represented by:
+
+<pre>
+imganalisys.py
+</pre>
+
+This module is associated with the main image-analysis application.
+
+It is the central place to investigate when examining the overall application startup and request-handling implementation.
+
+== Supporting modules ==
+
+The project contains several supporting Python files.
+
+{| class="wikitable" style="width:100%;"
+! File
+! Documented role
+|-
+| <code>imganalisys.py</code>
+| Main image-analysis application.
+|-
+| <code>imgdescript.py</code>
+| Image-description functionality.
+|-
+| <code>upload.py</code>
+| Upload-related functionality.
+|-
+| <code>video.py</code>
+| Video-related functionality.
+|-
+| <code>vision.py</code>
+| Vision and AI-related functionality.
+|-
+| <code>vsiencode.py</code>
+| Encoding-related functionality.
+|-
+| <code>vsfind.py</code>
+| Search-related functionality.
+|}
+
+= Python Modules =
+
+== imganalisys.py ==
+
+The <code>imganalisys.py</code> module is associated with the main application.
+
+It should be considered the starting point when examining the overall application structure.
+
+Areas to investigate include:
+
+* Application initialization.
+* Flask configuration.
+* Route definitions.
+* Request processing.
+* Image-analysis workflows.
+* Connections to supporting modules.
+* Error handling.
+* Application startup.
+
+=== Development considerations ===
+
+Changes to the main application should preserve compatibility with the supporting modules.
+
+When adding new functionality, consider whether the feature belongs in the main application or in an independent module.
+
+== imgdescript.py ==
+
+The <code>imgdescript.py</code> module is associated with image descriptions.
+
+Image-description functionality is useful for converting visual information into human-readable text.
+
+Development areas include:
+
+* Input validation.
+* Image loading.
+* Image preparation.
+* Model communication.
+* Description generation.
+* Description formatting.
+* Error handling.
+* Result storage.
+
+== upload.py ==
+
+The <code>upload.py</code> module is associated with upload functionality.
+
+File uploads should be handled carefully.
+
+Important considerations include:
+
+* File validation.
+* Filename handling.
+* Allowed file types.
+* Storage paths.
+* File size limits.
+* Invalid upload handling.
+* Duplicate filenames.
+* File permissions.
+* Safe storage.
+* Error reporting.
+
+== video.py ==
+
+The <code>video.py</code> module provides the project's video-related component.
+
+Video-processing development should consider:
+
+* Video file validation.
+* Video decoding.
+* Frame extraction.
+* Frame dimensions.
+* Frame rate.
+* Processing performance.
+* Memory consumption.
+* Video decoding errors.
+* Supported formats.
+* Output handling.
+
+== vision.py ==
+
+The <code>vision.py</code> module is associated with vision functionality.
+
+This component is relevant to the project's AI-assisted visual processing.
+
+Areas of interest include:
+
+* Model configuration.
+* Input preparation.
+* Vision requests.
+* Model responses.
+* Response handling.
+* Model availability.
+* Error handling.
+* Integration with the main application.
+
+== vsiencode.py ==
+
+The <code>vsiencode.py</code> module is associated with encoding-related functionality.
+
+Encoding systems are useful when converting or preparing data for other processing components.
+
+Development considerations include:
+
+* Input validation.
+* Data format consistency.
+* Encoding compatibility.
+* Output validation.
+* Error handling.
+* Performance.
+* Integration with other modules.
+
+== vsfind.py ==
+
+The <code>vsfind.py</code> module is associated with search-related functionality.
+
+Search-related development may involve:
+
+* Query handling.
+* Input validation.
+* Search criteria.
+* Result formatting.
+* Matching logic.
+* Error handling.
+* Integration with other components.
+
+= Flask Application =
+
+== Overview ==
+
+Flask is the web framework used by the project.
+
+Flask provides a lightweight foundation for building Python web applications.
+
+It supports:
+
+* HTTP request handling.
+* URL routing.
+* Template rendering.
+* Request data access.
+* Response generation.
+* Application configuration.
+* Error handlers.
+
+== Application routes ==
+
+Routes define how the application responds to HTTP requests.
+
+A Flask route typically associates a URL with a Python function.
+
+Example:
+
+<syntaxhighlight lang="python">
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route("/")
+def home():
+    return "PyIMAnalisys"
+
+if __name__ == "__main__":
+    app.run()
+</syntaxhighlight>
+
+This is a generic Flask example, not a claim about the exact routes currently implemented in PyIMAnalisys.
+
+== Request handling ==
+
+An application request may involve several stages:
+
+# The client sends an HTTP request.
+# Flask receives the request.
+# The matching route is selected.
+# The corresponding function executes.
+# Input data is validated.
+# Required processing is performed.
+# A response is generated.
+# Flask returns the response.
+
+== Templates ==
+
+The <code>templates/</code> directory contains the application's HTML templates.
+
+Flask commonly uses Jinja templates to render dynamic HTML.
+
+Templates can contain:
+
+* HTML elements.
+* Template variables.
+* Conditional statements.
+* Loops.
+* Template inheritance.
+* Static references.
+* Form elements.
+
+=== Template example ===
+
+<syntaxhighlight lang="html">
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PyIMAnalisys</title>
+</head>
+<body>
+    <h1>PyIMAnalisys</h1>
+    <p>Local image and video analysis.</p>
+</body>
+</html>
+</syntaxhighlight>
+
+= AI Models =
+
+== Model overview ==
+
+The <code>models/</code> directory stores model-related assets.
+
+Models are important because they provide the computational capabilities used by AI-related components.
+
+The project may use multiple model families for different visual-processing tasks.
+
+== Model directory ==
+
+The model directory is organized into subdirectories.
+
+The actual directory contents may change as models are added, removed, or updated.
+
+A model directory can contain:
+
+* Model weights.
+* ONNX files.
+* Configuration files.
+* Supporting assets.
+* Metadata.
+* Model-specific resources.
+
+== Vision-language models ==
+
+Vision-language models can process visual information and produce textual responses.
+
+Such models can be useful for:
+
+* Image description.
+* Visual question answering.
+* Scene interpretation.
+* Object identification.
+* Visual summaries.
+
+== Moondream ==
+
+Moondream is the configured default vision model for the project.
+
+The model is accessed through the local Ollama integration.
+
+Model performance depends on:
+
+* Available memory.
+* CPU performance.
+* GPU availability.
+* Input image resolution.
+* Model size.
+* Ollama configuration.
+
+== Model management ==
+
+Model management should account for storage requirements.
+
+Large model files can occupy significant disk space.
+
+Developers should consider:
+
+* Model versions.
+* Model licenses.
+* Model storage.
+* Model integrity.
+* Model compatibility.
+* Hardware requirements.
+* Download sources.
+* Update procedures.
+
+= Ollama Integration =
+
+== Overview ==
+
+Ollama provides a local interface for running supported AI models.
+
+PyIMAnalisys uses Ollama as its local AI integration.
+
+== Local architecture ==
+
+The general communication architecture is:
+
+<pre>
+PyIMAnalisys
+     |
+     v
+Vision module
+     |
+     v
+Ollama service
+     |
+     v
+Vision-language model
+     |
+     v
+Generated response
+     |
+     v
+PyIMAnalisys
+</pre>
+
+== Model availability ==
+
+A model must be available to the local Ollama service before it can be used.
+
+A developer can inspect locally available models using:
+
+<syntaxhighlight lang="bash">
+ollama list
+</syntaxhighlight>
+
+== Running a model ==
+
+A model can be started through the Ollama command-line interface.
+
+Example:
+
+<syntaxhighlight lang="bash">
+ollama run moondream
+</syntaxhighlight>
+
+The exact model identifier must match the installed model.
+
+== Service considerations ==
+
+The Ollama service must be reachable by the application.
+
+Important considerations include:
+
+* Service availability.
+* Host configuration.
+* Port configuration.
+* Model availability.
+* Request timeouts.
+* Response handling.
+* Network accessibility.
+* Resource consumption.
+
+== Local processing ==
+
+Local processing can provide advantages such as:
+
+* Reduced dependence on external AI APIs.
+* Local control of model execution.
+* Flexible model selection.
+* Local development.
+* Greater control over processing infrastructure.
+
+Local execution does not automatically guarantee that every part of an application is private. Network configuration, logs, uploads, and other integrations must also be considered.
+
+= OpenCV Integration =
+
+== Overview ==
+
+OpenCV is a computer vision library.
+
+It provides tools for working with images and videos.
+
+== Image loading ==
+
+OpenCV can load image files using:
+
+<syntaxhighlight lang="python">
+import cv2
+
+image = cv2.imread("image.jpg")
+
+if image is None:
+    raise ValueError("Unable to load image")
+</syntaxhighlight>
+
+== Image dimensions ==
+
+An image's dimensions can be inspected through its array shape.
+
+<syntaxhighlight lang="python">
+height, width = image.shape[:2]
+
+print("Width:", width)
+print("Height:", height)
+</syntaxhighlight>
+
+== Image resizing ==
+
+Images can be resized before processing.
+
+<syntaxhighlight lang="python">
+resized = cv2.resize(image, (640, 480))
+</syntaxhighlight>
+
+== Video capture ==
+
+OpenCV supports video capture through its VideoCapture interface.
+
+<syntaxhighlight lang="python">
+import cv2
+
+capture = cv2.VideoCapture("video.mp4")
+
+if not capture.isOpened():
+    raise RuntimeError("Unable to open video")
+
+capture.release()
+</syntaxhighlight>
+
+== Frame processing ==
+
+Video processing can involve reading frames sequentially.
+
+<syntaxhighlight lang="python">
+import cv2
+
+capture = cv2.VideoCapture("video.mp4")
+
+while capture.isOpened():
+    success, frame = capture.read()
+
+    if not success:
+        break
+
+    height, width = frame.shape[:2]
+
+    print(width, height)
+
+capture.release()
+</syntaxhighlight>
+
+= Image Analysis =
+
+== Introduction ==
+
+Image analysis involves extracting useful information from visual input.
+
+PyIMAnalisys provides a project structure for image-related processing.
+
+== Image input ==
+
+Image input can originate from:
+
+* Uploaded files.
+* Existing local files.
+* Application-managed storage.
+* Video frames.
+* Other compatible input sources.
+
+== Image preprocessing ==
+
+Preprocessing can improve compatibility with downstream processing components.
+
+Common operations include:
+
+* Resizing.
+* Cropping.
+* Color conversion.
+* Normalization.
+* Format conversion.
+* Resolution adjustment.
+* Image validation.
+
+== Image formats ==
+
+Common image formats include:
+
+{| class="wikitable"
+! Format
+! Description
+|-
+| JPEG
+| Common lossy image format.
+|-
+| PNG
+| Image format supporting lossless compression and transparency.
+|-
+| WebP
+| Modern image format.
+|-
+| BMP
+| Bitmap image format.
+|-
+| TIFF
+| Image format commonly used in professional imaging workflows.
+|-
+| GIF
+| Image format supporting multiple frames.
+|}
+
+Support depends on the installed libraries and application implementation.
+
+== Image validation ==
+
+Image validation is important for reliability and security.
+
+A validation process should consider:
+
+* File extension.
+* Actual file format.
+* File size.
+* Image dimensions.
+* Successful decoding.
+* Corrupted files.
+* Unsupported formats.
+
+= Image Description =
+
+== Purpose ==
+
+Image descriptions convert visual information into textual output.
+
+Descriptions can be used to summarize an image or communicate its contents.
+
+== Description workflow ==
+
+A typical workflow consists of:
+
+# Select an image.
+# Load the image.
+# Validate the input.
+# Prepare the image.
+# Submit the image to the vision component.
+# Receive the model response.
+# Process the response.
+# Store the description if required.
+# Display the result.
+
+== Description storage ==
+
+The <code>descriptions/</code> directory is reserved for description-related data.
+
+The directory currently contains a placeholder file:
+
+<pre>
+descriptions/
+    .dummy
+</pre>
+
+The placeholder ensures that the otherwise empty directory can be represented in Git.
+
+== Description quality ==
+
+Description quality can depend on:
+
+* Model capability.
+* Image resolution.
+* Image contents.
+* Prompt wording.
+* Input preparation.
+* Model configuration.
+* Processing limitations.
+
+= Video Processing =
+
+== Introduction ==
+
+Video processing extends image analysis to moving visual content.
+
+A video is composed of frames displayed over time.
+
+== Video input ==
+
+Video input should be validated before processing.
+
+Validation can include:
+
+* File existence.
+* File readability.
+* Supported codecs.
+* Container format.
+* Video duration.
+* Frame dimensions.
+* Frame rate.
+
+== Video frames ==
+
+Frames are individual images extracted from a video stream.
+
+Each frame can be processed independently or as part of a larger workflow.
+
+== Frame extraction ==
+
+A video-processing system can extract frames at selected intervals.
+
+Frame extraction can reduce the amount of data that must be analyzed.
+
+== Processing performance ==
+
+Video analysis can require substantial resources.
+
+Performance considerations include:
+
+* Resolution.
+* Frame rate.
+* Video duration.
+* Number of processed frames.
+* Model inference time.
+* Memory usage.
+* Storage usage.
+* CPU and GPU availability.
+
+== Video errors ==
+
+Potential errors include:
+
+* Unsupported codecs.
+* Corrupted files.
+* Invalid video paths.
+* Decoder failures.
+* Missing frames.
+* Insufficient memory.
+* File permission errors.
+
+= Encoding System =
+
+== Overview ==
+
+The encoding-related component is represented by <code>vsiencode.py</code>.
+
+Encoding is a broad technical area that can involve transforming data between representations.
+
+== General considerations ==
+
+Encoding-related operations should consider:
+
+* Input format.
+* Output format.
+* Character encoding.
+* Binary data.
+* Compatibility.
+* Data integrity.
+* Error handling.
+
+== Data integrity ==
+
+Encoded output should be validated whenever possible.
+
+Unexpected input should not silently produce invalid output.
+
+= Search System =
+
+== Overview ==
+
+The search-related component is represented by <code>vsfind.py</code>.
+
+Search functionality can provide a way to locate information or resources.
+
+== Search considerations ==
+
+A search implementation should consider:
+
+* Search terms.
+* Matching behavior.
+* Case sensitivity.
+* Input validation.
+* Result ordering.
+* Empty queries.
+* No-result conditions.
+* Error handling.
+
+== Result handling ==
+
+Search results should be presented consistently.
+
+Where possible, results should contain enough information to identify the matching resource.
+
+= Storage System =
+
+== Overview ==
+
+PyIMAnalisys contains dedicated directories for uploaded files and generated descriptions.
+
+These directories separate different categories of application data.
+
+== Upload storage ==
+
+The <code>uploads/</code> directory is reserved for uploaded files.
+
+Current structure:
+
+<pre>
+uploads/
+    .dummy
+</pre>
+
+== Description storage ==
+
+The <code>descriptions/</code> directory is reserved for descriptions.
+
+Current structure:
+
+<pre>
+descriptions/
+    .dummy
+</pre>
+
+== Storage safety ==
+
+Storage systems should account for:
+
+* Filename collisions.
+* File permissions.
+* Disk space.
+* File validation.
+* Directory permissions.
+* Untrusted input.
+* Retention policies.
+* Backup requirements.
+
+== Temporary files ==
+
+Temporary files should be managed carefully.
+
+Unused temporary files can consume storage space.
+
+Applications should remove temporary data when it is no longer required.
+
+= Installation =
+
+== Requirements ==
+
+The project uses Python and a collection of supporting components.
+
+The required packages depend on the current implementation.
+
+Common dependencies associated with the project include:
+
+* Python.
+* Flask.
+* OpenCV.
+* Ollama.
+* Supporting Python libraries.
+
+== Python environment ==
+
+A virtual environment can isolate project dependencies.
+
+Example:
+
+<syntaxhighlight lang="bash">
+python3 -m venv .venv
+</syntaxhighlight>
+
+Activate the environment on Linux:
+
+<syntaxhighlight lang="bash">
+source .venv/bin/activate
+</syntaxhighlight>
+
+== Installing Flask ==
+
+<syntaxhighlight lang="bash">
+pip install flask
+</syntaxhighlight>
+
+== Installing OpenCV ==
+
+<syntaxhighlight lang="bash">
+pip install opencv-python
+</syntaxhighlight>
+
+== Dependency management ==
+
+A dependency file can be used to document the required Python packages.
+
+Example:
+
+<syntaxhighlight lang="bash">
+pip freeze > requirements.txt
+</syntaxhighlight>
+
+A generated dependency list should be reviewed before being committed.
+
+== Ollama installation ==
+
+Ollama must be installed and configured separately.
+
+After installation, verify that the service is available.
+
+Inspect installed models:
+
+<syntaxhighlight lang="bash">
+ollama list
+</syntaxhighlight>
+
+== Project startup ==
+
+The actual startup command depends on the application's entry-point configuration.
+
+For a Flask application, a typical command is:
+
+<syntaxhighlight lang="bash">
+python3 imganalisys.py
+</syntaxhighlight>
+
+This command assumes the main module contains the appropriate application startup code.
+
+= Configuration =
+
+== General configuration ==
+
+Configuration controls how the application operates.
+
+Possible configuration areas include:
+
+* Flask settings.
+* Upload directories.
+* Description directories.
+* Model identifiers.
+* Ollama service addresses.
+* Request timeouts.
+* Debug settings.
+* File-size limits.
+
+== Environment variables ==
+
+Environment variables can be used to keep configuration separate from application code.
+
+Example:
+
+<syntaxhighlight lang="bash">
+export OLLAMA_HOST=http://127.0.0.1:11434
+</syntaxhighlight>
+
+The application must be configured to read any environment variables used.
+
+== Debug configuration ==
+
+Debug mode is useful during development.
+
+Production deployments should not expose Flask's development debugger to untrusted users.
+
+== File configuration ==
+
+File-related settings should be consistent across application modules.
+
+Paths should be validated before use.
+
+= Getting Started =
+
+== First steps ==
+
+# Obtain the project repository.
+# Enter the project directory.
+# Inspect the Python source files.
+# Prepare the Python environment.
+# Install required dependencies.
+# Configure the local AI integration.
+# Verify model availability.
+# Start the application.
+# Open the application using its configured address.
+
+== Repository ==
+
+The project repository is hosted on GitHub.
+
+[https://github.com/Francesco12o/PyIMAnalisys PyIMAnalisys repository]
+
+== Inspecting the project ==
+
+The following commands can help inspect the repository:
+
+<syntaxhighlight lang="bash">
+ls -la
+</syntaxhighlight>
+
+List Python files:
+
+<syntaxhighlight lang="bash">
+find . -type f -name '*.py'
+</syntaxhighlight>
+
+Inspect Git status:
+
+<syntaxhighlight lang="bash">
+git status
+</syntaxhighlight>
+
+= Usage =
+
+== General workflow ==
+
+A general application workflow may include:
+
+# Open the web application.
+# Select an available operation.
+# Provide an image or video.
+# Submit the input.
+# Wait for processing.
+# Review the generated result.
+# Save or retain the result if supported.
+
+== Image workflow ==
+
+The image workflow focuses on individual images.
+
+Possible stages include:
+
+* Input selection.
+* Input validation.
+* Image loading.
+* Image preprocessing.
+* AI processing.
+* Result generation.
+* Result display.
+
+== Video workflow ==
+
+The video workflow focuses on video input.
+
+Possible stages include:
+
+* Video selection.
+* Video validation.
+* Video loading.
+* Frame extraction.
+* Frame processing.
+* Result handling.
+
+= Development =
+
+== Development philosophy ==
+
+PyIMAnalisys is designed as a modular Python project.
+
+Individual components should remain understandable and maintainable.
+
+Development should prioritize:
+
+* Readable code.
+* Consistent naming.
+* Modular architecture.
+* Input validation.
+* Reliable error handling.
+* Clear documentation.
+* Reproducible environments.
+* Responsible storage management.
+
+== Source code organization ==
+
+New functionality should be placed in the appropriate module.
+
+Avoid placing unrelated functionality into the main application when a dedicated module would be more suitable.
+
+== Python conventions ==
+
+Python code should follow consistent formatting and naming conventions.
+
+Recommended practices include:
+
+* Use descriptive variable names.
+* Keep functions focused.
+* Avoid unnecessary global state.
+* Handle exceptions explicitly.
+* Document complex behavior.
+* Validate external input.
+* Use meaningful error messages.
+
+== Error handling ==
+
+Errors should be handled in a predictable manner.
+
+A useful error-handling strategy includes:
+
+* Detecting invalid input.
+* Catching expected exceptions.
+* Reporting useful information.
+* Avoiding accidental data loss.
+* Preventing application crashes where possible.
+* Logging relevant failures.
+
+== Logging ==
+
+Logging can help developers understand application behavior.
+
+Useful logging categories include:
+
+* Application startup.
+* Request handling.
+* Upload operations.
+* Image processing.
+* Video processing.
+* Model communication.
+* Storage operations.
+* Exceptions.
+
+== Testing ==
+
+Testing should cover individual modules and integrated workflows.
+
+Useful test categories include:
+
+* Unit tests.
+* Integration tests.
+* Input validation tests.
+* File handling tests.
+* Image processing tests.
+* Video processing tests.
+* Model communication tests.
+* Error handling tests.
+
+== Performance ==
+
+Performance depends on several factors.
+
+These include:
+
+* Image resolution.
+* Video resolution.
+* Model size.
+* Model execution speed.
+* CPU resources.
+* GPU resources.
+* Available RAM.
+* Disk performance.
+* Number of concurrent requests.
+
+== Memory management ==
+
+Image and video processing can consume significant memory.
+
+Developers should avoid loading unnecessary copies of large files.
+
+Video frames should be released when they are no longer needed.
+
+== Code maintenance ==
+
+Maintenance should include:
+
+* Reviewing dependencies.
+* Fixing bugs.
+* Updating documentation.
+* Checking model compatibility.
+* Improving error handling.
+* Removing obsolete code.
+* Reviewing security practices.
+
+= Git and GitHub =
+
+== Repository information ==
+
+The project repository is:
+
+[https://github.com/Francesco12o/PyIMAnalisys PyIMAnalisys on GitHub]
+
+== Git repository ==
+
+Git is used for source-code version control.
+
+It tracks changes to the project over time.
+
+== Main branch ==
+
+The primary development branch is:
+
+<code>main</code>
+
+== Git LFS ==
+
+Git Large File Storage is used for large model assets.
+
+The project uses LFS rules for:
+
+<syntaxhighlight lang="text">
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
+</syntaxhighlight>
+
+== LFS inspection ==
+
+Inspect tracked LFS files:
+
+<syntaxhighlight lang="bash">
+git lfs ls-files
+</syntaxhighlight>
+
+Inspect LFS status:
+
+<syntaxhighlight lang="bash">
+git lfs status
+</syntaxhighlight>
+
+== Committing changes ==
+
+Example:
+
+<syntaxhighlight lang="bash">
+git add .
+git commit -m "Update PyIMAnalisys"
+</syntaxhighlight>
+
+== Pushing changes ==
+
+<syntaxhighlight lang="bash">
+git push origin main
+</syntaxhighlight>
+
+== Repository maintenance ==
+
+Developers should review changes before committing.
+
+Large model files should be checked to ensure that they are handled by Git LFS where appropriate.
+
+Generated data and sensitive files should not be committed accidentally.
+
+= Security =
+
+== General security ==
+
+Security is an important part of any web application.
+
+PyIMAnalisys should treat uploaded files and external input as untrusted.
+
+== Upload validation ==
+
+Upload validation should consider:
+
+* File extensions.
+* File signatures.
+* Actual file formats.
+* File sizes.
+* Malformed files.
+* Unexpected content.
+* Path traversal attempts.
+
+== Filename safety ==
+
+User-supplied filenames should never be trusted as filesystem paths.
+
+Applications should use safe filename handling.
+
+== Path traversal ==
+
+Path traversal occurs when input is used to access files outside an intended directory.
+
+File paths should be normalized and validated.
+
+== Web application security ==
+
+Security considerations include:
+
+* Input validation.
+* Request size limits.
+* Secure session configuration.
+* CSRF protection where applicable.
+* Safe template rendering.
+* Debugger protection.
+* Access control.
+* Dependency updates.
+
+== Local service security ==
+
+Local AI services should be exposed only to the network interfaces that are required.
+
+Unnecessary external access should be avoided.
+
+== Sensitive information ==
+
+Credentials, private keys, access tokens, and personal data should not be committed to the repository.
+
+= Troubleshooting =
+
+== Application does not start ==
+
+Possible causes include:
+
+* Missing Python dependencies.
+* Incorrect Python environment.
+* Invalid configuration.
+* Missing files.
+* Import errors.
+* Port conflicts.
+* Incorrect startup command.
+
+Useful inspection command:
+
+<syntaxhighlight lang="bash">
+python3 --version
+</syntaxhighlight>
+
+== Flask import error ==
+
+Install Flask in the active Python environment:
+
+<syntaxhighlight lang="bash">
+pip install flask
+</syntaxhighlight>
+
+== OpenCV import error ==
+
+Check whether OpenCV is installed:
+
+<syntaxhighlight lang="bash">
+python3 -c "import cv2; print(cv2.__version__)"
+</syntaxhighlight>
+
+== Ollama unavailable ==
+
+Check whether Ollama is installed:
+
+<syntaxhighlight lang="bash">
+ollama --version
+</syntaxhighlight>
+
+Inspect available models:
+
+<syntaxhighlight lang="bash">
+ollama list
+</syntaxhighlight>
+
+Check whether the configured Ollama endpoint is reachable.
+
+== Model not found ==
+
+A model identifier must match an installed model.
+
+Inspect available model names before changing the application configuration.
+
+== Image cannot be opened ==
+
+Possible causes include:
+
+* Unsupported format.
+* Corrupted file.
+* Invalid path.
+* Insufficient permissions.
+* Failed image decoding.
+
+== Video cannot be opened ==
+
+Possible causes include:
+
+* Unsupported codec.
+* Missing decoder.
+* Corrupted video.
+* Incorrect file path.
+* Invalid container.
+* Insufficient resources.
+
+== Upload failure ==
+
+Check:
+
+* Directory permissions.
+* Available storage.
+* File-size limits.
+* Allowed extensions.
+* Filename validation.
+* Application error logs.
+
+== Git LFS problems ==
+
+Check LFS installation:
+
+<syntaxhighlight lang="bash">
+git lfs version
+</syntaxhighlight>
+
+Inspect LFS tracking:
+
+<syntaxhighlight lang="bash">
+git lfs ls-files
+</syntaxhighlight>
+
+Inspect attributes:
+
+<syntaxhighlight lang="bash">
+cat .gitattributes
+</syntaxhighlight>
+
+= Frequently Asked Questions =
+
+== What is PyIMAnalisys? ==
+
+PyIMAnalisys is a Python project for image and video analysis with computer vision and local AI integration.
+
+== What programming language does it use? ==
+
+The primary programming language is Python.
+
+== Does it use Flask? ==
+
+Yes. Flask is part of the project's application stack.
+
+== Does it use OpenCV? ==
+
+Yes. OpenCV is part of its computer vision stack.
+
+== Does it use Ollama? ==
+
+Yes. Ollama provides local AI model integration.
+
+== Which vision model is configured by default? ==
+
+The configured default model is moondream.
+
+== Does it support video? ==
+
+The project contains a dedicated video-related Python module.
+
+== Where are uploaded files stored? ==
+
+The project includes an <code>uploads/</code> directory.
+
+== Where are descriptions stored? ==
+
+The project includes a <code>descriptions/</code> directory.
+
+== Where are model assets stored? ==
+
+The project includes a <code>models/</code> directory.
+
+== Where are the HTML templates? ==
+
+The HTML templates are stored in <code>templates/</code>.
+
+== Where is the source code hosted? ==
+
+The project is hosted at:
+
+[https://github.com/Francesco12o/PyIMAnalisys GitHub]
+
+== Does the project require an external AI API? ==
+
+The project integrates with locally running Ollama models. Other external dependencies depend on the specific implementation.
+
+= Roadmap =
+
+The roadmap represents possible areas for future development.
+
+== Application improvements ==
+
+* Improve application organization.
+* Improve request handling.
+* Improve error reporting.
+* Improve configuration management.
+* Improve application documentation.
+* Improve interface consistency.
+
+== Image analysis improvements ==
+
+* Expand image-processing capabilities.
+* Improve image validation.
+* Add additional analysis options.
+* Improve result formatting.
+* Improve processing efficiency.
+
+== Video improvements ==
+
+* Expand video-processing workflows.
+* Improve frame extraction.
+* Improve video validation.
+* Improve processing performance.
+* Improve result organization.
+
+== AI improvements ==
+
+* Support additional vision-language models.
+* Improve model configuration.
+* Improve prompt handling.
+* Improve response processing.
+* Improve model error handling.
+
+== Developer improvements ==
+
+* Expand automated tests.
+* Improve code documentation.
+* Improve dependency management.
+* Improve repository organization.
+* Improve contribution guidelines.
+
+= Contributing =
+
+== Introduction ==
+
+Contributions can help improve PyIMAnalisys.
+
+Developers should review the existing code before making changes.
+
+== Contribution guidelines ==
+
+Contributors should:
+
+* Keep changes focused.
+* Follow existing project conventions.
+* Test modified functionality.
+* Document new behavior.
+* Avoid committing generated files unnecessarily.
+* Check Git status before committing.
+* Preserve Git LFS configuration.
+* Use descriptive commit messages.
+
+== Bug reports ==
+
+A useful bug report should contain:
+
+* A clear title.
+* A description of the problem.
+* Steps to reproduce.
+* Expected behavior.
+* Actual behavior.
+* Relevant error messages.
+* Python version.
+* Operating environment.
+* Relevant dependency versions.
+
+== Feature requests ==
+
+Feature requests should explain:
+
+* The proposed functionality.
+* The problem it solves.
+* How it could integrate with the existing architecture.
+* Potential compatibility considerations.
+
+= Licensing =
+
+== License information ==
+
+The project contains a file named:
+
+<code>LICENSE.md</code>
+
+The repository's license terms should be consulted before copying, modifying, or redistributing project code.
+
+== Third-party components ==
+
+PyIMAnalisys uses external software and libraries.
+
+Each dependency and model should be used according to its own license.
+
+Developers should review the licensing conditions of:
+
+* Python packages.
+* OpenCV.
+* Flask.
+* Ollama.
+* Vision-language models.
+* Downloaded model weights.
+* Other third-party assets.
+
+= Documentation standards =
+
+== General rules ==
+
+Documentation should be clear, accurate, and maintained alongside the project.
+
+== Naming ==
+
+Use consistent names for modules, features, and directories.
+
+== Examples ==
+
+Examples should be clearly identified as examples.
+
+A generic example should not be presented as an implemented project feature.
+
+== Version information ==
+
+Documentation should be updated when significant project behavior changes.
+
+== Accuracy ==
+
+Documentation should reflect the actual implementation.
+
+Unsupported features should not be described as completed features.
+
+= Glossary =
+
+{| class="wikitable" style="width:100%;"
+! Term
+! Meaning
+|-
+| AI
+| Artificial Intelligence.
+|-
+| API
+| Application Programming Interface.
+|-
+| Computer vision
+| The processing and interpretation of visual information.
+|-
+| Flask
+| A Python web framework.
+|-
+| Frame
+| A single image within a video.
+|-
+| Image preprocessing
+| Preparing an image before further processing.
+|-
+| Inference
+| Running a trained model to produce an output.
+|-
+| LFS
+| Git Large File Storage.
+|-
+| Model
+| A trained machine-learning system or its stored parameters.
+|-
+| ONNX
+| Open Neural Network Exchange.
+|-
+| OpenCV
+| Open Source Computer Vision Library.
+|-
+| Ollama
+| A tool for running supported AI models locally.
+|-
+| Python
+| The primary programming language used by the project.
+|-
+| Video capture
+| Reading video data from a source.
+|-
+| Vision-language model
+| A model that works with visual information and language.
+|}
+
+= External resources =
+
+== Project resources ==
+
+* [https://github.com/Francesco12o/PyIMAnalisys GitHub repository]
+
+== Python ==
+
+* [https://www.python.org/ Python official website]
+* [https://docs.python.org/ Python documentation]
+
+== Flask ==
+
+* [https://flask.palletsprojects.com/ Flask documentation]
+
+== OpenCV ==
+
+* [https://opencv.org/ OpenCV official website]
+* [https://docs.opencv.org/ OpenCV documentation]
+
+== Ollama ==
+
+* [https://ollama.com/ Ollama official website]
+* [https://github.com/ollama/ollama Ollama GitHub repository]
+
+== Git ==
+
+* [https://git-scm.com/ Git official website]
+* [https://git-lfs.com/ Git LFS official website]
+
+== MediaWiki ==
+
+* [https://www.mediawiki.org/ MediaWiki]
+* [https://www.mediawiki.org/wiki/Help:Formatting MediaWiki formatting guide]
+
+= Project maintenance =
+
+== Maintaining the homepage ==
+
+The homepage should remain the primary navigation point for the documentation.
+
+When a new documentation page is created, add a link to the relevant section.
+
+== Maintaining technical pages ==
+
+Technical documentation should be reviewed whenever the corresponding implementation changes.
+
+== Maintaining examples ==
+
+Examples should be tested when possible.
+
+== Maintaining the directory structure ==
+
+The directory structure should be updated whenever files or directories are added, removed, or renamed.
+
+== Maintaining dependencies ==
+
+Dependency changes should be reflected in installation documentation.
+
+== Maintaining model documentation ==
+
+Model documentation should specify the actual model identifier and relevant requirements.
+
+= Final notes =
+
+PyIMAnalisys is a modular project combining Python application development, computer vision, image analysis, video processing, and local artificial intelligence.
+
+This homepage serves as the starting point for understanding the project and navigating its documentation.
+
+The GitHub repository remains the primary source for the current implementation.
+
+<div style="text-align:center; padding:20px; margin-top:25px; border-top:1px solid #aaa;">
+
+'''PyIMAnalisys'''
+
+<small>Local AI. Computer Vision. Python Development.</small>
+
+[https://github.com/Francesco12o/PyIMAnalisys Visit the GitHub repository]
+
+</div>
+
+[[Category:PyIMAnalisys]]
+[[Category:Projects]]
+[[Category:Python]]
+[[Category:Artificial intelligence]]
+[[Category:Computer vision]]
