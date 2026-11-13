@@ -1,0 +1,897 @@
+{{DISPLAYTITLE:PyIMAnalisys — Installation}}
+
+<div style="text-align:center; padding:30px 15px; border-radius:12px; background:linear-gradient(120deg,#111827,#263b59); color:white;">
+
+<div style="font-size:34px; font-weight:bold; letter-spacing:2px;">
+PyIMAnalisys
+</div>
+
+<div style="font-size:19px; margin-top:10px;">
+Installation Guide
+</div>
+
+<div style="font-size:13px; margin-top:15px;">
+SETUP • DEPENDENCIES • CONFIGURATION • FIRST RUN
+</div>
+
+</div>
+
+__NOTOC__
+
+= Installation =
+
+Welcome to the PyIMAnalisys installation guide.
+
+This page explains how to obtain the project, prepare a Python environment, install dependencies, configure the required components, and start the application.
+
+PyIMAnalisys is a Python-based image and video analysis project integrating Flask, OpenCV, and locally hosted artificial intelligence through Ollama.
+
+This guide is intended for developers and users who want to install and run PyIMAnalisys on their own systems.
+
+== Installation overview ==
+
+The installation process consists of several stages:
+
+# Prepare the operating system.
+# Install Python.
+# Install Git.
+# Obtain the PyIMAnalisys repository.
+# Create a Python virtual environment.
+# Install the required Python packages.
+# Install and configure Ollama.
+# Obtain the required AI model.
+# Configure the application.
+# Start PyIMAnalisys.
+# Verify that the application works.
+
+== System requirements ==
+
+=== General requirements ===
+
+The following components are associated with the project:
+
+{| class="wikitable" style="width:100%;"
+! Component
+! Purpose
+! Requirement
+|-
+| Python
+| Main programming language
+| Required
+|-
+| Flask
+| Web application framework
+| Required
+|-
+| OpenCV
+| Computer vision
+| Required for corresponding functionality
+|-
+| Ollama
+| Local AI model execution
+| Required for Ollama-powered functionality
+|-
+| Git
+| Repository management
+| Recommended
+|-
+| Git LFS
+| Large model file management
+| Required when retrieving LFS-managed model assets
+|}
+
+=== Hardware considerations ===
+
+Hardware requirements depend on the selected models and the type of analysis being performed.
+
+Consider the following:
+
+* Available RAM.
+* CPU performance.
+* GPU availability.
+* Storage capacity.
+* Image resolution.
+* Video resolution.
+* Model size.
+* Number of concurrent processing operations.
+
+Local AI inference can be performed using CPU resources, although larger models may require substantially more memory and processing time.
+
+=== Storage requirements ===
+
+The project includes a model directory.
+
+Model files can occupy considerable storage space.
+
+Ensure that sufficient storage is available before downloading additional models.
+
+= Preparing the system =
+
+== Python installation ==
+
+Python is the primary programming language used by PyIMAnalisys.
+
+Verify that Python is installed:
+
+<syntaxhighlight lang="bash">
+python3 --version
+</syntaxhighlight>
+
+If Python is unavailable, install it using the package manager for your operating system.
+
+=== Debian and Ubuntu ===
+
+<syntaxhighlight lang="bash">
+sudo apt update
+sudo apt install python3 python3-pip python3-venv
+</syntaxhighlight>
+
+=== Arch Linux ===
+
+<syntaxhighlight lang="bash">
+sudo pacman -S python python-pip
+</syntaxhighlight>
+
+=== Windows ===
+
+Download Python from:
+
+https://www.python.org/downloads/
+
+During installation, enable the option to add Python to PATH.
+
+Verify the installation:
+
+<syntaxhighlight lang="powershell">
+python --version
+</syntaxhighlight>
+
+== Git installation ==
+
+Git is used to obtain and maintain the project repository.
+
+Verify Git:
+
+<syntaxhighlight lang="bash">
+git --version
+</syntaxhighlight>
+
+=== Debian and Ubuntu ===
+
+<syntaxhighlight lang="bash">
+sudo apt install git
+</syntaxhighlight>
+
+=== Arch Linux ===
+
+<syntaxhighlight lang="bash">
+sudo pacman -S git
+</syntaxhighlight>
+
+=== Windows ===
+
+Download Git from:
+
+https://git-scm.com/downloads
+
+== Git LFS installation ==
+
+PyIMAnalisys uses Git LFS for large model files.
+
+Git LFS allows large binary assets to be stored separately from ordinary Git objects.
+
+Verify whether Git LFS is installed:
+
+<syntaxhighlight lang="bash">
+git lfs version
+</syntaxhighlight>
+
+If it is unavailable, install Git LFS using the appropriate package manager.
+
+Initialize Git LFS:
+
+<syntaxhighlight lang="bash">
+git lfs install
+</syntaxhighlight>
+
+The project uses the following tracking rules:
+
+<syntaxhighlight lang="text">
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
+</syntaxhighlight>
+
+These rules associate ONNX and PyTorch model files with Git LFS.
+
+= Obtaining PyIMAnalisys =
+
+== GitHub repository ==
+
+The official project repository is hosted on GitHub.
+
+Repository address:
+
+https://github.com/Francesco12o/PyIMAnalisys
+
+== Clone the repository ==
+
+Open a terminal and execute:
+
+<syntaxhighlight lang="bash">
+git clone https://github.com/Francesco12o/PyIMAnalisys.git
+</syntaxhighlight>
+
+Enter the project directory:
+
+<syntaxhighlight lang="bash">
+cd PyIMAnalisys
+</syntaxhighlight>
+
+== Download Git LFS assets ==
+
+After cloning, retrieve the LFS-managed files:
+
+<syntaxhighlight lang="bash">
+git lfs pull
+</syntaxhighlight>
+
+Verify the downloaded model assets:
+
+<syntaxhighlight lang="bash">
+git lfs ls-files
+</syntaxhighlight>
+
+If a model file appears as a small text pointer instead of the actual model, verify Git LFS installation and retrieve the corresponding object.
+
+== Inspect the repository ==
+
+List the project contents:
+
+<syntaxhighlight lang="bash">
+ls -la
+</syntaxhighlight>
+
+The repository contains the main Python modules and supporting directories.
+
+= Python environment =
+
+== Why use a virtual environment? ==
+
+A virtual environment isolates project dependencies from the system-wide Python installation.
+
+This helps prevent dependency conflicts between projects.
+
+It also makes it easier to recreate the environment.
+
+== Create the environment ==
+
+From the PyIMAnalisys project directory:
+
+<syntaxhighlight lang="bash">
+python3 -m venv .venv
+</syntaxhighlight>
+
+== Activate on Linux ==
+
+<syntaxhighlight lang="bash">
+source .venv/bin/activate
+</syntaxhighlight>
+
+== Activate on Windows CMD ==
+
+<syntaxhighlight lang="bat">
+.venv\Scripts\activate.bat
+</syntaxhighlight>
+
+== Activate on Windows PowerShell ==
+
+<syntaxhighlight lang="powershell">
+.venv\Scripts\Activate.ps1
+</syntaxhighlight>
+
+== Verify the environment ==
+
+<syntaxhighlight lang="bash">
+python --version
+pip --version
+</syntaxhighlight>
+
+The Python executable should point to the virtual environment when it is activated.
+
+== Upgrade pip ==
+
+<syntaxhighlight lang="bash">
+python -m pip install --upgrade pip
+</syntaxhighlight>
+
+= Installing Python dependencies =
+
+== Flask ==
+
+Flask is the web framework used by PyIMAnalisys.
+
+Install it with:
+
+<syntaxhighlight lang="bash">
+pip install flask
+</syntaxhighlight>
+
+== OpenCV ==
+
+OpenCV provides computer vision functionality.
+
+Install the Python package:
+
+<syntaxhighlight lang="bash">
+pip install opencv-python
+</syntaxhighlight>
+
+== Additional dependencies ==
+
+Other dependencies may be required by individual project modules.
+
+Their exact requirements should be determined from the current source code and any dependency manifest included in the repository.
+
+Do not assume that installing Flask and OpenCV alone installs every dependency.
+
+== Verify Flask ==
+
+<syntaxhighlight lang="bash">
+python -c "import flask; print(flask.__version__)"
+</syntaxhighlight>
+
+== Verify OpenCV ==
+
+<syntaxhighlight lang="bash">
+python -c "import cv2; print(cv2.__version__)"
+</syntaxhighlight>
+
+== Verify Python imports ==
+
+A basic import check can help identify missing packages.
+
+<syntaxhighlight lang="python">
+import flask
+import cv2
+
+print("Flask imported successfully")
+print("OpenCV imported successfully")
+</syntaxhighlight>
+
+= Installing Ollama =
+
+== Overview ==
+
+Ollama provides the local AI model execution environment used by PyIMAnalisys.
+
+The application uses Ollama for its vision-language model integration.
+
+== Download Ollama ==
+
+Official website:
+
+https://ollama.com/
+
+Follow the installation instructions for your operating system.
+
+== Verify Ollama ==
+
+After installation, run:
+
+<syntaxhighlight lang="bash">
+ollama --version
+</syntaxhighlight>
+
+== Check available models ==
+
+<syntaxhighlight lang="bash">
+ollama list
+</syntaxhighlight>
+
+== Obtain Moondream ==
+
+Moondream is the configured default vision model for PyIMAnalisys.
+
+Download the model:
+
+<syntaxhighlight lang="bash">
+ollama pull moondream
+</syntaxhighlight>
+
+== Run Moondream ==
+
+<syntaxhighlight lang="bash">
+ollama run moondream
+</syntaxhighlight>
+
+== Ollama service ==
+
+The Ollama service must be available when the application attempts to use it.
+
+The default local Ollama API endpoint is commonly:
+
+<syntaxhighlight lang="text">
+http://127.0.0.1:11434
+</syntaxhighlight>
+
+Verify connectivity:
+
+<syntaxhighlight lang="bash">
+curl http://127.0.0.1:11434/api/tags
+</syntaxhighlight>
+
+The endpoint can differ when Ollama is configured to listen on another address.
+
+= Application configuration =
+
+== General configuration ==
+
+Configuration depends on the current application implementation.
+
+Before starting the application, inspect its source code for:
+
+* Flask initialization.
+* Model identifiers.
+* Ollama connection settings.
+* Upload directory configuration.
+* Description directory configuration.
+* Request size limits.
+* Required environment variables.
+
+== Ollama host ==
+
+If the application supports the <code>OLLAMA_HOST</code> environment variable, a local endpoint can be configured as follows:
+
+<syntaxhighlight lang="bash">
+export OLLAMA_HOST=http://127.0.0.1:11434
+</syntaxhighlight>
+
+The application must explicitly use this setting for it to affect its connection.
+
+== Model selection ==
+
+The default configured model is:
+
+<syntaxhighlight lang="text">
+moondream
+</syntaxhighlight>
+
+Ensure that the model identifier used by the application matches an installed Ollama model.
+
+== Upload directory ==
+
+The project contains:
+
+<syntaxhighlight lang="text">
+uploads/
+</syntaxhighlight>
+
+This directory is reserved for uploaded content.
+
+The application must have appropriate permissions to write to it.
+
+== Description directory ==
+
+The project contains:
+
+<syntaxhighlight lang="text">
+descriptions/
+</syntaxhighlight>
+
+This directory is reserved for description-related data.
+
+The application must have appropriate permissions to write to it.
+
+== Templates directory ==
+
+The project contains:
+
+<syntaxhighlight lang="text">
+templates/
+</syntaxhighlight>
+
+Flask commonly searches this directory for Jinja templates.
+
+= Starting PyIMAnalisys =
+
+== Enter the project directory ==
+
+<syntaxhighlight lang="bash">
+cd PyIMAnalisys
+</syntaxhighlight>
+
+== Activate the environment ==
+
+Linux:
+
+<syntaxhighlight lang="bash">
+source .venv/bin/activate
+</syntaxhighlight>
+
+Windows:
+
+<syntaxhighlight lang="bat">
+.venv\Scripts\activate.bat
+</syntaxhighlight>
+
+== Verify the source files ==
+
+<syntaxhighlight lang="bash">
+ls -la
+</syntaxhighlight>
+
+== Start the application ==
+
+The main application module is:
+
+<syntaxhighlight lang="text">
+imganalisys.py
+</syntaxhighlight>
+
+A typical startup command is:
+
+<syntaxhighlight lang="bash">
+python3 imganalisys.py
+</syntaxhighlight>
+
+This assumes the module contains the application's startup configuration.
+
+== Access the web interface ==
+
+Once Flask starts successfully, inspect the terminal output for the listening address.
+
+A common local development address is:
+
+<syntaxhighlight lang="text">
+http://127.0.0.1:5000
+</syntaxhighlight>
+
+The actual address and port depend on the application's configuration.
+
+= Installation verification =
+
+== Python verification ==
+
+<syntaxhighlight lang="bash">
+python3 --version
+</syntaxhighlight>
+
+== Git verification ==
+
+<syntaxhighlight lang="bash">
+git status
+</syntaxhighlight>
+
+== Git LFS verification ==
+
+<syntaxhighlight lang="bash">
+git lfs status
+</syntaxhighlight>
+
+== Flask verification ==
+
+<syntaxhighlight lang="bash">
+python3 -c "import flask; print('Flask OK')"
+</syntaxhighlight>
+
+== OpenCV verification ==
+
+<syntaxhighlight lang="bash">
+python3 -c "import cv2; print('OpenCV OK')"
+</syntaxhighlight>
+
+== Ollama verification ==
+
+<syntaxhighlight lang="bash">
+ollama list
+</syntaxhighlight>
+
+== Model verification ==
+
+Confirm that Moondream appears in the list of available Ollama models.
+
+== Directory verification ==
+
+<syntaxhighlight lang="bash">
+ls -la templates models uploads descriptions
+</syntaxhighlight>
+
+= Updating PyIMAnalisys =
+
+== Update from GitHub ==
+
+Enter the repository:
+
+<syntaxhighlight lang="bash">
+cd PyIMAnalisys
+</syntaxhighlight>
+
+Retrieve the latest changes:
+
+<syntaxhighlight lang="bash">
+git pull origin main
+</syntaxhighlight>
+
+== Update Git LFS assets ==
+
+<syntaxhighlight lang="bash">
+git lfs pull
+</syntaxhighlight>
+
+== Update Python packages ==
+
+If the project uses a dependency manifest, review it and update the environment accordingly.
+
+Example:
+
+<syntaxhighlight lang="bash">
+pip install --upgrade -r requirements.txt
+</syntaxhighlight>
+
+This command requires a valid <code>requirements.txt</code> file.
+
+== Update Ollama models ==
+
+Model updates should be performed deliberately.
+
+Check the installed model:
+
+<syntaxhighlight lang="bash">
+ollama list
+</syntaxhighlight>
+
+Pull the desired model version when appropriate.
+
+= Uninstallation =
+
+== Remove the Python environment ==
+
+Deactivate the environment:
+
+<syntaxhighlight lang="bash">
+deactivate
+</syntaxhighlight>
+
+Remove the virtual environment:
+
+<syntaxhighlight lang="bash">
+rm -rf .venv
+</syntaxhighlight>
+
+== Remove the project directory ==
+
+Only after preserving any important project data:
+
+<syntaxhighlight lang="bash">
+rm -rf PyIMAnalisys
+</syntaxhighlight>
+
+== Remove Ollama models ==
+
+Ollama models are managed separately from the project directory.
+
+Inspect installed models:
+
+<syntaxhighlight lang="bash">
+ollama list
+</syntaxhighlight>
+
+A model can be removed using:
+
+<syntaxhighlight lang="bash">
+ollama rm moondream
+</syntaxhighlight>
+
+This removes the model from Ollama and is not required when uninstalling PyIMAnalisys.
+
+= Troubleshooting =
+
+== Python command not found ==
+
+Verify that Python is installed and available through PATH.
+
+== pip command not found ==
+
+Try invoking pip through Python:
+
+<syntaxhighlight lang="bash">
+python3 -m pip --version
+</syntaxhighlight>
+
+== Virtual environment activation fails ==
+
+Verify that the environment exists:
+
+<syntaxhighlight lang="bash">
+ls -la .venv
+</syntaxhighlight>
+
+Recreate it if necessary.
+
+== Flask module not found ==
+
+Activate the virtual environment and install Flask:
+
+<syntaxhighlight lang="bash">
+python -m pip install flask
+</syntaxhighlight>
+
+== OpenCV module not found ==
+
+Install OpenCV:
+
+<syntaxhighlight lang="bash">
+python -m pip install opencv-python
+</syntaxhighlight>
+
+== Ollama connection refused ==
+
+Check that the Ollama service is running and listening at the configured endpoint.
+
+== Moondream not found ==
+
+Inspect available models:
+
+<syntaxhighlight lang="bash">
+ollama list
+</syntaxhighlight>
+
+Pull the model if it is not installed:
+
+<syntaxhighlight lang="bash">
+ollama pull moondream
+</syntaxhighlight>
+
+== Git LFS pointer files ==
+
+If model files contain pointer text instead of actual binary data, check Git LFS.
+
+<syntaxhighlight lang="bash">
+git lfs install
+git lfs pull
+</syntaxhighlight>
+
+== Permission denied ==
+
+Check the permissions of the project directory and its storage directories.
+
+== Port already in use ==
+
+Another process may already be using the configured Flask port.
+
+Check the application configuration and select an available port if necessary.
+
+== Missing templates ==
+
+Verify that the <code>templates/</code> directory exists and contains the expected HTML files.
+
+== Insufficient storage ==
+
+Check available disk space before downloading models or processing large videos.
+
+= Installation security =
+
+== Trusted sources ==
+
+Obtain the project from its official repository.
+
+Install Python packages from trusted package sources.
+
+Download Ollama from its official website.
+
+== Model licensing ==
+
+Review the license terms of each model before using or redistributing it.
+
+== Upload security ==
+
+Uploaded files should be validated before being processed.
+
+== Network security ==
+
+Avoid exposing local development services to untrusted networks without appropriate security controls.
+
+== Credentials ==
+
+Do not place API keys, passwords, or other secrets directly into committed source files.
+
+= Installation checklist =
+
+The following checklist can be used to verify the installation.
+
+{| class="wikitable" style="width:100%;"
+! Task
+! Status
+|-
+| Python installed
+| Pending verification
+|-
+| Git installed
+| Pending verification
+|-
+| Git LFS installed
+| Pending verification
+|-
+| Repository cloned
+| Pending verification
+|-
+| LFS assets retrieved
+| Pending verification
+|-
+| Virtual environment created
+| Pending verification
+|-
+| Flask installed
+| Pending verification
+|-
+| OpenCV installed
+| Pending verification
+|-
+| Ollama installed
+| Pending verification
+|-
+| Moondream available
+| Pending verification
+|-
+| Application configuration checked
+| Pending verification
+|-
+| Application started
+| Pending verification
+|}
+
+= Related pages =
+
+* [[Home]]
+* [[Features]]
+* [[Architecture]]
+* [[Configuration]]
+* [[Getting Started]]
+* [[Usage]]
+* [[Python Modules]]
+* [[AI Models]]
+* [[Ollama Integration]]
+* [[Image Analysis]]
+* [[Video Processing]]
+* [[Troubleshooting]]
+* [[FAQ]]
+* [[Development]]
+* [[Contributing]]
+* [[License]]
+
+= External resources =
+
+* [https://github.com/Francesco12o/PyIMAnalisys PyIMAnalisys GitHub repository]
+* [https://www.python.org/ Python]
+* [https://docs.python.org/ Python documentation]
+* [https://flask.palletsprojects.com/ Flask documentation]
+* [https://opencv.org/ OpenCV]
+* [https://docs.opencv.org/ OpenCV documentation]
+* [https://ollama.com/ Ollama]
+* [https://git-scm.com/ Git]
+* [https://git-lfs.com/ Git LFS]
+* [https://www.mediawiki.org/ MediaWiki]
+
+= Final notes =
+
+PyIMAnalisys installation involves preparing the Python environment, obtaining the source code, installing dependencies, configuring Ollama, and verifying the application.
+
+The exact dependency list and application configuration should always be checked against the current repository.
+
+For project updates, source-code changes, and the latest implementation details, consult the official GitHub repository.
+
+<div style="text-align:center; padding:20px; margin-top:25px; border-top:1px solid #aaa;">
+
+'''PyIMAnalisys — Installation Guide'''
+
+<small>Python • Flask • OpenCV • Ollama • Local AI</small>
+
+[https://github.com/Francesco12o/PyIMAnalisys Official GitHub Repository]
+
+</div>
+
+[[Category:PyIMAnalisys]]
+[[Category:Installation]]
+[[Category:Documentation]]
+[[Category:Python]]
+[[Category:Software setup]]
