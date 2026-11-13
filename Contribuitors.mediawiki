@@ -1,0 +1,241 @@
+{{DISPLAYTITLE:PyIMAnalisys — Contributors}}
+
+= Contributors and Acknowledgements =
+
+Welcome to the official PyIMAnalisys Contributors page!
+
+This page recognizes the people, AI tools, and technologies involved in the creation, development, documentation, and maintenance of PyIMAnalisys.
+
+== Project Creator ==
+
+=== Francesco12o ===
+
+[[File:GitHub-Mark.png|64px|link=https://github.com/Francesco12o]]
+
+'''GitHub Account:''' [https://github.com/Francesco12o Francesco12o]
+
+'''Role:''' Creator, Main Developer, Project Maintainer
+
+Francesco12o is the creator and primary developer of PyIMAnalisys.
+
+Responsibilities include:
+
+* Project creation and development.
+* Python programming.
+* Application architecture.
+* Flask integration.
+* OpenCV integration.
+* Ollama integration.
+* AI model integration.
+* Git and GitHub repository management.
+* Project documentation.
+* Feature development and maintenance.
+* Technical decisions and project direction.
+
+Francesco12o maintains control over the project's development direction and repository.
+
+== Artificial Intelligence Contributor ==
+
+=== OpenAI ChatGPT ===
+
+[[File:ChatGPT-Logo.svg|64px|link=https://chatgpt.com]]
+
+'''Organization:''' [https://openai.com/ OpenAI]
+
+'''Official application:''' [https://chatgpt.com/ ChatGPT]
+
+'''Android application:''' [https://play.google.com/store/apps/details?id=com.openai.chatgpt Google Play]
+
+'''iOS application:''' [https://apps.apple.com/app/openai-chatgpt/id6448311069 App Store]
+
+'''Role:''' AI Development Assistant and Documentation Assistant
+
+OpenAI ChatGPT has been used as an AI-assisted development tool during the development of PyIMAnalisys.
+
+Its assistance includes:
+
+* Python code generation and suggestions.
+* Debugging assistance.
+* Software architecture discussions.
+* Flask development assistance.
+* OpenCV explanations and implementation suggestions.
+* Ollama integration guidance.
+* Git and GitHub assistance.
+* README and Wiki documentation.
+* Technical explanations.
+* Feature planning and development ideas.
+
+ChatGPT is acknowledged as an AI assistant, not a human developer, project owner, or independent maintainer.
+
+OpenAI does not necessarily sponsor, endorse, own, or officially participate in PyIMAnalisys.
+
+All generated suggestions and implementations remain subject to review, testing, and approval by the project maintainer.
+
+== Vibe Coding ==
+
+=== Development Through AI-Assisted Programming ===
+
+PyIMAnalisys incorporates an AI-assisted development workflow, sometimes described as '''Vibe Coding'''.
+
+Vibe Coding is an informal programming approach where developers use natural-language instructions and AI tools to assist with software development.
+
+The workflow can include:
+
+# Describing a feature or programming problem.
+# Using an AI assistant to propose an implementation.
+# Reviewing the generated code.
+# Testing the implementation.
+# Fixing bugs and improving the code.
+# Integrating approved changes into the project.
+
+=== Vibe Coding Philosophy ===
+
+AI assistance can accelerate development, but it does not remove the developer's responsibilities.
+
+The project maintainer remains responsible for:
+
+* Code quality.
+* Software functionality.
+* Testing and debugging.
+* Security.
+* Dependency management.
+* License compliance.
+* Repository maintenance.
+* Final development decisions.
+
+'''AI-assisted programming is a development technique, not a replacement for software engineering.'''
+
+=== Transparency Statement ===
+
+Some programming suggestions, code drafts, documentation, and technical discussions associated with PyIMAnalisys may have been assisted by OpenAI ChatGPT.
+
+This acknowledgement is intended to provide transparency about the development workflow.
+
+== Technology Acknowledgements ==
+
+The following projects provide technologies used by or associated with PyIMAnalisys.
+
+These are upstream technology providers, not automatically direct contributors to this repository.
+
+=== Python ===
+
+[https://www.python.org/ Official Website]
+
+The primary programming language used for PyIMAnalisys.
+
+=== Flask ===
+
+[https://flask.palletsprojects.com/ Official Website]
+
+The web framework used for the application's web interface and backend functionality.
+
+=== OpenCV ===
+
+[https://opencv.org/ Official Website]
+
+Provides computer vision and image processing functionality.
+
+=== Ollama ===
+
+[https://ollama.com/ Official Website]
+
+Provides local AI model execution and integration.
+
+=== Moondream ===
+
+[https://moondream.ai/ Official Website]
+
+A vision-language model associated with AI-powered image understanding.
+
+=== Ultralytics ===
+
+[https://www.ultralytics.com/ Official Website]
+
+Provides the YOLO model ecosystem used by some computer vision workflows.
+
+== Contributor Roles ==
+
+{| class="wikitable"
+! Contributor
+! Role
+! Contribution
+|-
+| Francesco12o
+| Project Creator and Main Developer
+| Project development, programming, maintenance, documentation
+|-
+| OpenAI ChatGPT
+| AI Development Assistant
+| Programming assistance, technical explanations, documentation
+|-
+| Python
+| Technology Provider
+| Programming language and runtime
+|-
+| Flask
+| Technology Provider
+| Web application framework
+|-
+| OpenCV
+| Technology Provider
+| Computer vision and image processing
+|-
+| Ollama
+| Technology Provider
+| Local AI model runtime
+|}
+
+== Contributing to PyIMAnalisys ==
+
+PyIMAnalisys welcomes useful suggestions, bug reports, improvements, and contributions.
+
+Developers can participate through the official GitHub repository.
+
+'''Repository:''' [https://github.com/Francesco12o/PyIMAnalisys PyIMAnalisys on GitHub]
+
+Possible contributions include:
+
+* Bug reports.
+* Feature suggestions.
+* Python code improvements.
+* Documentation improvements.
+* Testing and compatibility reports.
+* Computer vision improvements.
+* AI model integration suggestions.
+* Performance improvements.
+
+All proposed contributions are subject to project review.
+
+== Project Independence ==
+
+PyIMAnalisys is an independent software project.
+
+References to OpenAI, ChatGPT, Python, Flask, OpenCV, Ollama, and other technologies are acknowledgements of tools and upstream projects.
+
+They do not imply official partnerships, sponsorships, endorsements, or ownership.
+
+All third-party trademarks, software, and services belong to their respective owners.
+
+== Acknowledgements ==
+
+Special recognition:
+
+* '''Francesco12o''' — Creator, primary developer, and maintainer.
+* '''OpenAI ChatGPT''' — AI-assisted programming and documentation support.
+* '''Python''' — Programming language.
+* '''Flask''' — Web framework.
+* '''OpenCV''' — Computer vision framework.
+* '''Ollama''' — Local AI runtime.
+* '''Moondream''' — Vision-language model ecosystem.
+* '''Ultralytics''' — YOLO model ecosystem.
+
+Thank you to everyone contributing to the development and improvement of PyIMAnalisys!
+
+----
+
+''This page is maintained as part of the PyIMAnalisys documentation.''
+
+[[Category:PyIMAnalisys]]
+[[Category:Contributors]]
+[[Category:Development]]
+[[Category:Acknowledgements]]
