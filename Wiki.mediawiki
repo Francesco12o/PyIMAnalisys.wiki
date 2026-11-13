@@ -1,0 +1,1242 @@
+{{DISPLAYTITLE:PyIMAnalisys}}
+
+{{Short description|Python-based image and video analysis software}}
+
+{{Infobox software
+| name = PyIMAnalisys
+| logo = 
+| screenshot = 
+| caption = 
+| developer = PyIMAnalisys Contributors
+| released = 
+| latest release version = 
+| programming language = Python
+| operating system = Cross-platform, subject to dependencies
+| genre = Image analysis, video processing, computer vision
+| license = See repository LICENSE.md
+| website = https://github.com/Francesco12o/PyIMAnalisys
+| repository = https://github.com/Francesco12o/PyIMAnalisys
+}}
+
+'''PyIMAnalisys''' is a Python-based software project focused on image analysis, video processing, computer vision, and artificial intelligence integration. Its architecture combines Python application modules with the Flask web framework, OpenCV computer vision functionality, and Ollama for locally running compatible artificial intelligence models.
+
+The project is organized as a modular application, with separate components for image analysis, image descriptions, file uploads, video processing, vision functionality, encoding-related operations, and search-related operations.
+
+PyIMAnalisys is designed around the combination of traditional image-processing techniques and AI-assisted visual interpretation. Its local AI integration allows compatible models to be executed through an Ollama service rather than requiring every AI operation to depend on a remote inference API.
+
+The project source code is hosted on GitHub.
+
+== Overview ==
+
+{| class="wikitable"
+! Property
+! Description
+|-
+| Name
+| PyIMAnalisys
+|-
+| Type
+| Image and video analysis software
+|-
+| Primary language
+| Python
+|-
+| Web framework
+| Flask
+|-
+| Computer vision library
+| OpenCV
+|-
+| AI runtime
+| Ollama
+|-
+| Default vision model
+| Moondream
+|-
+| Architecture
+| Modular Python application
+|-
+| Repository
+| [https://github.com/Francesco12o/PyIMAnalisys GitHub]
+|}
+
+PyIMAnalisys brings together several areas of software development:
+
+* Python application development.
+* Web application development.
+* Image processing.
+* Computer vision.
+* Artificial intelligence.
+* Video processing.
+* Local model execution.
+* File management.
+* Software modularity.
+
+== Etymology and spelling ==
+
+The name '''PyIMAnalisys''' is a project-specific name combining elements associated with Python, image analysis, and analysis-related functionality.
+
+The name can be interpreted as a combination of:
+
+* '''Py''': commonly associated with Python.
+* '''IMA''': an abbreviation-like reference to images.
+* '''nalisys''': part of the project's distinctive spelling of the word analysis.
+
+The spelling '''Analisys''' is nonstandard in English. The standard English spelling is '''analysis''' in the singular and '''analyses''' in the plural.
+
+The project name nevertheless uses the distinctive spelling '''PyIMAnalisys'''.
+
+The spelling of the repository and project name should be preserved when referring to the software.
+
+=== Standard English spelling ===
+
+{| class="wikitable"
+! Form
+! Usage
+|-
+| Analysis
+| Standard English singular form.
+|-
+| Analyses
+| Standard English plural form.
+|-
+| Analisys
+| Nonstandard English spelling.
+|-
+| PyIMAnalisys
+| Project-specific proper name.
+|}
+
+=== Capitalization ===
+
+The project name uses a mixture of uppercase and lowercase characters.
+
+The preferred written form is:
+
+<code>PyIMAnalisys</code>
+
+The name should not be automatically corrected to another spelling when referring to the actual project.
+
+== History ==
+
+=== Origins ===
+
+PyIMAnalisys was developed as a Python-oriented project for image and video analysis.
+
+The project structure includes separate modules for different responsibilities rather than placing all functionality into one Python source file.
+
+Its development combines several established technologies, including Flask, OpenCV, and Ollama.
+
+The available project documentation identifies the following components:
+
+* Main image-analysis application.
+* Image-description module.
+* Upload module.
+* Video module.
+* Vision module.
+* Encoding-related module.
+* Search-related module.
+* HTML template directory.
+* Model directory.
+* Upload storage directory.
+* Description storage directory.
+
+=== Development history ===
+
+The development of PyIMAnalisys involves the integration of multiple software components.
+
+The project uses a Git repository for source-code management and Git Large File Storage (Git LFS) for large model assets.
+
+The repository includes ONNX and PyTorch model files tracked through Git LFS.
+
+=== Project milestones ===
+
+The following table describes documented architectural and repository milestones rather than claiming unverified release dates.
+
+{| class="wikitable"
+! Milestone
+! Description
+|-
+| Initial project organization
+| Establishment of the Python source structure.
+|-
+| Flask integration
+| Introduction of a web application framework.
+|-
+| Image processing
+| Development of image-related functionality.
+|-
+| Video component
+| Addition of a dedicated video module.
+|-
+| Vision integration
+| Integration of vision-related functionality.
+|-
+| Ollama integration
+| Local AI model execution through Ollama.
+|-
+| Model storage
+| Organization of model assets.
+|-
+| GitHub hosting
+| Publication and management of source code through GitHub.
+|-
+| Git LFS integration
+| Management of large model files through Git LFS.
+|-
+| Documentation
+| Creation of project documentation and wiki pages.
+|}
+
+=== Current development ===
+
+The project includes a modular Python structure and documentation describing its main components.
+
+Future development can involve improvements to image processing, video processing, AI integration, error handling, model management, and the user interface.
+
+= Technical background =
+
+== Python ==
+
+[[File:Python-logo-notext.svg|right|100px|Python logo]]
+
+'''Python''' is a high-level, general-purpose programming language known for its readable syntax and extensive ecosystem of libraries.
+
+Python is the primary programming language used by PyIMAnalisys.
+
+The language provides the foundation for the application's modules, processing logic, integration with external services, and web application functionality.
+
+=== History of Python ===
+
+Python was created by Guido van Rossum and first released in 1991.
+
+The language was designed with an emphasis on code readability and a relatively simple programming syntax.
+
+Python has developed into a widely used language for:
+
+* Web development.
+* Scientific computing.
+* Automation.
+* Data analysis.
+* Artificial intelligence.
+* Machine learning.
+* Computer vision.
+* System administration.
+
+=== Python in PyIMAnalisys ===
+
+Python is responsible for the primary application logic.
+
+The project's Python modules separate different areas of functionality.
+
+Examples include:
+
+* <code>imganalisys.py</code>
+* <code>imgdescript.py</code>
+* <code>upload.py</code>
+* <code>video.py</code>
+* <code>vision.py</code>
+* <code>vsiencode.py</code>
+* <code>vsfind.py</code>
+
+Python allows these components to communicate through imports, functions, classes, and other programming interfaces.
+
+=== Python ecosystem ===
+
+Python has a large collection of third-party libraries.
+
+Libraries relevant to the PyIMAnalisys technology stack include:
+
+* Flask.
+* OpenCV.
+* NumPy.
+* Requests.
+* Pillow.
+* Other packages required by individual components.
+
+The exact dependencies depend on the current implementation.
+
+=== Python advantages ===
+
+Python offers several advantages for projects involving artificial intelligence and image processing.
+
+These include:
+
+* Readable syntax.
+* Extensive documentation.
+* Large package ecosystem.
+* Cross-platform support.
+* Integration with native libraries.
+* Support for machine-learning frameworks.
+* Rapid application development.
+
+=== Python limitations ===
+
+Python is an interpreted language and may have higher execution overhead than compiled languages for certain workloads.
+
+Image processing and AI inference can therefore rely on optimized native libraries and external runtimes.
+
+OpenCV and other numerical libraries often perform computationally intensive operations using optimized compiled code.
+
+== Flask ==
+
+[[File:Flask_logo.svg|right|100px|Flask logo]]
+
+'''Flask''' is a lightweight web framework written in Python.
+
+It is used to build web applications and HTTP services.
+
+Flask is part of the PyIMAnalisys technology stack and provides a foundation for application routes, HTTP requests, responses, and template rendering.
+
+=== History of Flask ===
+
+Flask was created by Armin Ronacher and initially released in 2010.
+
+It is associated with the Pallets Projects organization.
+
+Flask is based on the Werkzeug WSGI toolkit and the Jinja template engine.
+
+=== Architecture ===
+
+Flask uses a lightweight core that can be extended with additional libraries and extensions.
+
+Its primary components include:
+
+* Application objects.
+* URL routing.
+* Request handling.
+* Response generation.
+* Template rendering.
+* Application configuration.
+* Error handling.
+
+=== URL routing ===
+
+Flask routes associate URL paths with Python functions.
+
+Example:
+
+<syntaxhighlight lang="python">
+from flask import Flask
+
+app = Flask(__name__)
+
+@app.route("/")
+def index():
+    return "PyIMAnalisys"
+
+if __name__ == "__main__":
+    app.run()
+</syntaxhighlight>
+
+The example demonstrates a basic Flask application.
+
+It is not a complete representation of the actual PyIMAnalisys source code.
+
+=== Jinja templates ===
+
+Flask commonly uses Jinja for template rendering.
+
+Templates allow dynamic HTML generation.
+
+The PyIMAnalisys repository includes a directory named:
+
+<code>templates/</code>
+
+This directory is intended for the application's HTML templates.
+
+Jinja supports:
+
+* Variables.
+* Conditional statements.
+* Loops.
+* Template inheritance.
+* Filters.
+* Reusable template components.
+
+=== Flask in PyIMAnalisys ===
+
+Flask provides the web application foundation.
+
+It can be used to:
+
+* Receive user requests.
+* Present application pages.
+* Handle uploaded files.
+* Return analysis results.
+* Display generated descriptions.
+* Connect user-facing functionality to Python modules.
+
+The actual implemented routes and features are defined by the source code.
+
+=== Flask advantages ===
+
+* Lightweight architecture.
+* Python integration.
+* Flexible routing.
+* Template support.
+* Extensive ecosystem.
+* Suitable for small and medium-sized applications.
+
+=== Flask limitations ===
+
+Flask does not automatically provide every feature required by a complete web application.
+
+Authentication, database access, background processing, and other capabilities may require additional components.
+
+== OpenCV ==
+
+[[File:OpenCV_logo_black.svg|right|100px|OpenCV logo]]
+
+'''OpenCV''' is an open-source computer vision and image-processing library.
+
+Its name originates from Open Source Computer Vision Library.
+
+OpenCV is part of the PyIMAnalisys technology stack.
+
+It provides tools for reading, processing, transforming, and analyzing images and videos.
+
+=== History of OpenCV ===
+
+OpenCV originated as an Intel research initiative in 1999.
+
+The library was initially developed to provide accessible and efficient computer vision functionality.
+
+Over time, it developed into one of the most widely used computer vision libraries.
+
+OpenCV supports multiple programming languages and platforms.
+
+=== Main capabilities ===
+
+OpenCV includes functionality for:
+
+* Image loading.
+* Image saving.
+* Image resizing.
+* Image filtering.
+* Color conversion.
+* Object detection.
+* Video capture.
+* Video decoding.
+* Image transformations.
+* Feature detection.
+* Computer vision algorithms.
+
+=== Image processing ===
+
+Images are commonly represented as arrays of pixel values.
+
+OpenCV provides functions for loading and manipulating these arrays.
+
+Example:
+
+<syntaxhighlight lang="python">
+import cv2
+
+image = cv2.imread("image.jpg")
+
+if image is None:
+    raise ValueError("Image could not be loaded")
+
+height, width = image.shape[:2]
+
+print("Width:", width)
+print("Height:", height)
+</syntaxhighlight>
+
+=== Image resizing ===
+
+OpenCV supports resizing images.
+
+<syntaxhighlight lang="python">
+import cv2
+
+image = cv2.imread("image.jpg")
+
+if image is None:
+    raise ValueError("Invalid image")
+
+resized = cv2.resize(image, (640, 480))
+
+cv2.imwrite("resized.jpg", resized)
+</syntaxhighlight>
+
+=== Color conversion ===
+
+OpenCV supports multiple color spaces.
+
+For example, an image can be converted from BGR to grayscale.
+
+<syntaxhighlight lang="python">
+import cv2
+
+image = cv2.imread("image.jpg")
+
+if image is None:
+    raise ValueError("Invalid image")
+
+gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
+
+cv2.imwrite("grayscale.jpg", gray)
+</syntaxhighlight>
+
+=== Video processing ===
+
+OpenCV provides the VideoCapture interface for reading video streams.
+
+Video processing can involve:
+
+* Opening video files.
+* Reading frames.
+* Extracting frames.
+* Processing individual frames.
+* Obtaining frame dimensions.
+* Accessing video properties.
+
+Example:
+
+<syntaxhighlight lang="python">
+import cv2
+
+capture = cv2.VideoCapture("video.mp4")
+
+if not capture.isOpened():
+    raise RuntimeError("Could not open video")
+
+while True:
+    success, frame = capture.read()
+
+    if not success:
+        break
+
+    height, width = frame.shape[:2]
+
+    print(width, height)
+
+capture.release()
+</syntaxhighlight>
+
+=== OpenCV in PyIMAnalisys ===
+
+OpenCV provides the computer vision foundation for image and video operations.
+
+It is particularly relevant to the project's image and video processing components.
+
+The exact algorithms used by each module depend on its implementation.
+
+=== OpenCV limitations ===
+
+OpenCV is primarily a computer vision and image-processing library.
+
+It does not automatically provide natural-language descriptions of images.
+
+For AI-assisted visual interpretation, PyIMAnalisys integrates with a vision-language model through Ollama.
+
+== Ollama ==
+
+[[File:Ollama.png|right|100px|Ollama logo]]
+
+'''Ollama''' is a software platform for running supported artificial intelligence models locally.
+
+It provides a command-line interface and an HTTP API for interacting with models.
+
+Ollama is used by PyIMAnalisys for local AI integration.
+
+=== History of Ollama ===
+
+Ollama emerged as a tool for making local large language model execution more accessible.
+
+It provides a way to download, manage, and run supported models on personal computers and servers.
+
+Its ecosystem includes language models and vision-capable models.
+
+=== Main capabilities ===
+
+Ollama provides:
+
+* Model downloading.
+* Model management.
+* Local inference.
+* Model execution.
+* API access.
+* Command-line interaction.
+* Model configuration.
+
+=== Ollama command-line interface ===
+
+The Ollama command-line interface provides commands for managing models.
+
+List installed models:
+
+<syntaxhighlight lang="bash">
+ollama list
+</syntaxhighlight>
+
+Run a model:
+
+<syntaxhighlight lang="bash">
+ollama run moondream
+</syntaxhighlight>
+
+Download a model:
+
+<syntaxhighlight lang="bash">
+ollama pull moondream
+</syntaxhighlight>
+
+Remove a model:
+
+<syntaxhighlight lang="bash">
+ollama rm moondream
+</syntaxhighlight>
+
+=== Ollama API ===
+
+Ollama exposes an HTTP API.
+
+A commonly used local endpoint is:
+
+<code>http://127.0.0.1:11434</code>
+
+An application can communicate with Ollama through HTTP requests.
+
+Example request to inspect installed models:
+
+<syntaxhighlight lang="bash">
+curl http://127.0.0.1:11434/api/tags
+</syntaxhighlight>
+
+=== Vision-language models ===
+
+A vision-language model can accept visual input and produce language-based output.
+
+Such models can be used for:
+
+* Image descriptions.
+* Visual question answering.
+* Scene interpretation.
+* Object identification.
+* Visual summaries.
+
+=== Moondream ===
+
+Moondream is the configured default vision model for PyIMAnalisys.
+
+It is a vision-language model designed for visual understanding tasks.
+
+In PyIMAnalisys, Moondream is associated with the local Ollama integration.
+
+=== Ollama in PyIMAnalisys ===
+
+The general architecture is:
+
+<pre>
++-------------------------+
+|      PyIMAnalisys       |
++------------+------------+
+             |
+             v
++-------------------------+
+|       vision.py         |
++------------+------------+
+             |
+             v
++-------------------------+
+|      Ollama API         |
++------------+------------+
+             |
+             v
++-------------------------+
+|  Vision-language model  |
+|       Moondream         |
++------------+------------+
+             |
+             v
++-------------------------+
+|     Model response      |
++-------------------------+
+</pre>
+
+This diagram represents the conceptual integration rather than every internal implementation detail.
+
+=== Advantages of local AI ===
+
+Local AI execution can provide:
+
+* Control over model selection.
+* Local inference.
+* Reduced dependence on external inference APIs.
+* Flexible model management.
+* Offline operation after required assets are downloaded, where supported.
+* Greater control over deployment infrastructure.
+
+=== Limitations ===
+
+Local model execution depends on available hardware.
+
+Performance may vary according to:
+
+* CPU speed.
+* GPU acceleration.
+* RAM capacity.
+* Model size.
+* Image resolution.
+* Model architecture.
+* Ollama configuration.
+
+== Artificial intelligence ==
+
+'''Artificial intelligence''' (AI) is a field of computer science concerned with creating systems capable of performing tasks commonly associated with human intelligence.
+
+Examples include:
+
+* Image recognition.
+* Language understanding.
+* Pattern recognition.
+* Classification.
+* Prediction.
+* Content generation.
+* Visual interpretation.
+
+=== Machine learning ===
+
+Machine learning is a branch of artificial intelligence in which systems learn patterns from data.
+
+A trained model can process new inputs and generate predictions or other outputs.
+
+=== Deep learning ===
+
+Deep learning is a machine-learning approach based on artificial neural networks with multiple computational layers.
+
+Deep-learning models are widely used in image recognition, language processing, and computer vision.
+
+=== Vision-language models ===
+
+Vision-language models combine visual and language-processing capabilities.
+
+They can process images and produce textual responses.
+
+This technology is relevant to the AI-assisted functionality of PyIMAnalisys.
+
+= Software architecture =
+
+== Modular design ==
+
+PyIMAnalisys uses multiple Python source files to separate functionality.
+
+This organization allows different components to be developed and maintained independently.
+
+The known project structure includes:
+
+<pre>
+PyIMAnalisys/
+|
++-- LICENSE.md
++-- README.md
+|
++-- imganalisys.py
++-- imgdescript.py
++-- upload.py
++-- video.py
++-- vision.py
++-- vsiencode.py
++-- vsfind.py
+|
++-- templates/
+|
++-- models/
+|
++-- uploads/
+|
++-- descriptions/
+</pre>
+
+== Main application module ==
+
+The main application module is:
+
+<code>imganalisys.py</code>
+
+It is associated with the primary application.
+
+== Image-description module ==
+
+The file:
+
+<code>imgdescript.py</code>
+
+is associated with image-description functionality.
+
+== Upload module ==
+
+The file:
+
+<code>upload.py</code>
+
+is associated with file-upload functionality.
+
+== Video module ==
+
+The file:
+
+<code>video.py</code>
+
+is associated with video-related processing.
+
+== Vision module ==
+
+The file:
+
+<code>vision.py</code>
+
+is associated with vision-related functionality and AI integration.
+
+== Encoding module ==
+
+The file:
+
+<code>vsiencode.py</code>
+
+is associated with encoding-related operations.
+
+== Search module ==
+
+The file:
+
+<code>vsfind.py</code>
+
+is associated with search-related functionality.
+
+== Templates ==
+
+The <code>templates/</code> directory contains HTML templates.
+
+These templates can be rendered by Flask.
+
+== Models ==
+
+The <code>models/</code> directory stores model-related assets.
+
+The repository includes model files using ONNX and PyTorch formats.
+
+== Uploads ==
+
+The <code>uploads/</code> directory is intended for uploaded files.
+
+== Descriptions ==
+
+The <code>descriptions/</code> directory is intended for description-related data.
+
+= Image analysis =
+
+== Definition ==
+
+Image analysis is the process of extracting information from digital images.
+
+It can involve image processing, object detection, classification, segmentation, and visual interpretation.
+
+== Image formats ==
+
+Common image formats include:
+
+{| class="wikitable"
+! Format
+! Description
+|-
+| JPEG
+| Lossy image compression format.
+|-
+| PNG
+| Lossless image format with transparency support.
+|-
+| WebP
+| Modern image format.
+|-
+| BMP
+| Bitmap image format.
+|-
+| TIFF
+| Image format used in professional imaging workflows.
+|-
+| GIF
+| Image format supporting multiple frames.
+|}
+
+== Image preprocessing ==
+
+Preprocessing prepares images for later operations.
+
+Common techniques include:
+
+* Resizing.
+* Cropping.
+* Normalization.
+* Color conversion.
+* Noise reduction.
+* Compression.
+* Format conversion.
+
+== Image description ==
+
+Image description involves producing textual information about visual content.
+
+A vision-language model can analyze an image and generate a natural-language response.
+
+== Applications ==
+
+Image analysis has applications in:
+
+* Photography.
+* Robotics.
+* Medical imaging.
+* Industrial inspection.
+* Scientific research.
+* Document processing.
+* Security systems.
+* Accessibility.
+* Automated image organization.
+
+= Video processing =
+
+== Definition ==
+
+Video processing is the manipulation and analysis of moving visual information.
+
+Digital video is generally represented as a sequence of frames.
+
+== Video frames ==
+
+A frame is an individual image within a video.
+
+Video-processing software can extract frames and process them independently.
+
+== Frame rate ==
+
+Frame rate describes the number of frames displayed or processed per second.
+
+It is commonly measured in frames per second (FPS).
+
+== Video codecs ==
+
+Video codecs compress and decompress video data.
+
+Common codec families include:
+
+* H.264.
+* H.265.
+* VP9.
+* AV1.
+
+Codec support depends on the video-processing environment.
+
+== Video analysis ==
+
+Video analysis can involve:
+
+* Frame extraction.
+* Object detection.
+* Motion analysis.
+* Scene interpretation.
+* Image classification.
+* Visual summarization.
+
+== PyIMAnalisys video component ==
+
+The project's <code>video.py</code> module is associated with video functionality.
+
+Its implementation is part of the broader image and video analysis architecture.
+
+= Development =
+
+== Development philosophy ==
+
+PyIMAnalisys follows a modular Python-oriented development structure.
+
+Its development combines existing open-source technologies with project-specific application modules.
+
+The project can be extended through changes to its Python source code, templates, model assets, and supporting directories.
+
+== Source code management ==
+
+The project uses Git for version control.
+
+The main development branch is:
+
+<code>main</code>
+
+== GitHub repository ==
+
+The source repository is hosted at:
+
+[https://github.com/Francesco12o/PyIMAnalisys PyIMAnalisys on GitHub]
+
+== Git Large File Storage ==
+
+Git LFS is used to manage large model assets.
+
+The repository tracks files with the following extensions:
+
+<syntaxhighlight lang="text">
+*.onnx
+*.pt
+</syntaxhighlight>
+
+The corresponding Git attributes are:
+
+<syntaxhighlight lang="text">
+*.onnx filter=lfs diff=lfs merge=lfs -text
+*.pt filter=lfs diff=lfs merge=lfs -text
+</syntaxhighlight>
+
+== Development workflow ==
+
+A typical development workflow includes:
+
+# Inspect the existing source code.
+# Identify the component that requires modification.
+# Implement the change.
+# Test the modified functionality.
+# Update documentation.
+# Review the Git changes.
+# Commit the changes.
+# Push the changes to the repository.
+
+== Testing ==
+
+Testing is important for maintaining reliability.
+
+Potential test areas include:
+
+* Python module imports.
+* Flask application startup.
+* Image loading.
+* Image validation.
+* Video decoding.
+* Model communication.
+* Upload handling.
+* Storage operations.
+* Error handling.
+
+== Future development ==
+
+Possible areas for future work include:
+
+* Additional vision-language models.
+* More image-analysis operations.
+* Expanded video processing.
+* Better model management.
+* Improved user interface.
+* Automated testing.
+* Improved documentation.
+* Better processing performance.
+* More configurable analysis workflows.
+
+= Security and privacy =
+
+== Uploaded files ==
+
+Uploaded files should be treated as untrusted input.
+
+The application should validate uploaded content before processing it.
+
+== File validation ==
+
+Important validation checks include:
+
+* File extension.
+* File signature.
+* File size.
+* Actual file format.
+* Successful decoding.
+* Filename safety.
+
+== Local AI privacy ==
+
+Running an AI model locally can reduce the need to transmit images to external inference services.
+
+However, privacy also depends on the application's network configuration, storage behavior, logging, and other integrations.
+
+== Network security ==
+
+Local services should not be exposed to untrusted networks without appropriate access controls.
+
+== Model security ==
+
+Model files should be obtained from trusted sources.
+
+Model licensing and integrity should be checked before deployment.
+
+= Applications and use cases =
+
+== Image description ==
+
+PyIMAnalisys can be used as a foundation for applications that describe visual content.
+
+== Image exploration ==
+
+Image-analysis workflows can assist with understanding and organizing visual information.
+
+== Video exploration ==
+
+Video-related processing can be used to inspect video frames and extract visual information.
+
+== AI experimentation ==
+
+The local model integration makes the project relevant to experimentation with vision-language models.
+
+== Software development ==
+
+The modular source structure provides a basis for extending the project with additional Python functionality.
+
+= Limitations =
+
+PyIMAnalisys depends on its installed software components and their capabilities.
+
+Potential limitations include:
+
+* Model-dependent accuracy.
+* Hardware-dependent inference speed.
+* Video decoding compatibility.
+* Image format compatibility.
+* Storage requirements.
+* Dependency compatibility.
+* Network configuration.
+* Processing time for large files.
+
+The project's capabilities should be evaluated against its current source code rather than assumed from the capabilities of its underlying libraries.
+
+= Comparison with related technologies =
+
+{| class="wikitable"
+! Technology
+! Main purpose
+! Relationship to PyIMAnalisys
+|-
+| Python
+| Programming language
+| Main development language.
+|-
+| Flask
+| Web framework
+| Application framework.
+|-
+| OpenCV
+| Computer vision library
+| Image and video processing.
+|-
+| Ollama
+| Local AI runtime
+| AI model integration.
+|-
+| Moondream
+| Vision-language model
+| Default configured vision model.
+|-
+| Git
+| Version control
+| Source-code management.
+|-
+| Git LFS
+| Large-file version control
+| Model asset management.
+|}
+
+= Documentation =
+
+== Official project documentation ==
+
+The project repository contains its primary documentation.
+
+[https://github.com/Francesco12o/PyIMAnalisys GitHub repository]
+
+== Related wiki pages ==
+
+* [[Home]]
+* [[Installation]]
+* [[Features]]
+* [[Architecture]]
+* [[Configuration]]
+* [[Python Modules]]
+* [[Image Analysis]]
+* [[Video Processing]]
+* [[AI Models]]
+* [[Ollama Integration]]
+* [[Development]]
+* [[Troubleshooting]]
+* [[FAQ]]
+
+= References =
+
+== Project ==
+
+* [https://github.com/Francesco12o/PyIMAnalisys PyIMAnalisys source repository]
+
+== Python ==
+
+* [https://www.python.org/ Python official website]
+* [https://docs.python.org/ Python documentation]
+
+== Flask ==
+
+* [https://flask.palletsprojects.com/ Flask official documentation]
+* [https://github.com/pallets/flask Flask source repository]
+
+== OpenCV ==
+
+* [https://opencv.org/ OpenCV official website]
+* [https://docs.opencv.org/ OpenCV documentation]
+* [https://github.com/opencv/opencv OpenCV source repository]
+
+== Ollama ==
+
+* [https://ollama.com/ Ollama official website]
+* [https://github.com/ollama/ollama Ollama source repository]
+* [https://github.com/ollama/ollama/blob/main/docs/api.md Ollama API documentation]
+
+== Artificial intelligence ==
+
+* [https://www.nist.gov/artificial-intelligence NIST Artificial Intelligence]
+* [https://www.ibm.com/think/topics/artificial-intelligence Artificial intelligence overview]
+
+== Git ==
+
+* [https://git-scm.com/ Git official website]
+* [https://git-lfs.com/ Git LFS official website]
+
+== MediaWiki ==
+
+* [https://www.mediawiki.org/ MediaWiki official website]
+* [https://www.mediawiki.org/wiki/Help:Formatting MediaWiki formatting documentation]
+
+= See also =
+
+* Artificial intelligence
+* Computer vision
+* Digital image processing
+* Video processing
+* Machine learning
+* Deep learning
+* Python
+* Flask
+* OpenCV
+* Ollama
+* Vision-language models
+* Git
+* GitHub
+
+= External links =
+
+* [https://github.com/Francesco12o/PyIMAnalisys Official PyIMAnalisys repository]
+* [https://www.python.org/ Python]
+* [https://flask.palletsprojects.com/ Flask]
+* [https://opencv.org/ OpenCV]
+* [https://ollama.com/ Ollama]
+* [https://www.mediawiki.org/ MediaWiki]
+
+[[Category:PyIMAnalisys]]
+[[Category:Python software]]
+[[Category:Computer vision software]]
+[[Category:Artificial intelligence software]]
+[[Category:Image processing]]
+[[Category:Video processing]]
+[[Category:Flask applications]]
